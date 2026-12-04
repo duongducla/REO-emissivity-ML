@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+# regenerated outputs (run_all.py)
+figs_out_v2/
+ms/
+results_reference/
+# inputs that must not be redistributed
+scopus/scopus_401.csv
+scopus/scopus_screened.csv
+scopus/corpus.json
+*.pdf
