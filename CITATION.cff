@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this dataset or code, please cite the article and this archived version."
+title: "REO-emissivity-ML: provenance-tracked literature dataset and code for reference-anchored machine learning of the infrared emissivity of rare-earth-containing oxides"
+version: 1.0.0
+date-released: 2026-12-04
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - infrared emissivity
+  - rare-earth oxides
+  - materials informatics
+  - machine learning
+  - literature dataset
+authors:
+  - family-names: Le
+    given-names: Hoang Van
+    affiliation: "Institute of Military Equipment, Hanoi, Vietnam"
+  - family-names: Nguyen Thi
+    given-names: Lan Anh
+    affiliation: "Institute of Materials, Biology and Environment, Hanoi, Vietnam"
+  - family-names: Nguyen
+    given-names: Suu Vinh
+    affiliation: "Institute of Military Equipment, Hanoi, Vietnam"
+  - family-names: Nguyen
+    given-names: Hong Hanh
+    affiliation: "Institute of Military Equipment, Hanoi, Vietnam"
+  - family-names: Nguyen Thi
+    given-names: Hoai Phuong
+    affiliation: "Joint Vietnam-Russia Tropical Science and Technology Research Center, Hanoi, Vietnam"
+  - family-names: Luu
+    given-names: Dinh Xuan
+    affiliation: "Institute for Technology of Radioactivity and Rare Elements, Hanoi, Vietnam"
+  - family-names: La
+    given-names: Duong Duc
+    affiliation: "Institute of Materials, Biology and Environment, Hanoi, Vietnam"
+    email: duc.duong.la@gmail.com
+repository-code: "https://github.com/duongducla/REO-emissivity-ML"
